@@ -1,0 +1,1 @@
+discussion for University of New Mexico physics and poets, fall 2018
