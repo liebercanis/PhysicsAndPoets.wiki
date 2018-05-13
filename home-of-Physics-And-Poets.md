@@ -1,4 +1,4 @@
-[http://panda3.phys.unm.edu/nmcpp/gold/poets/](http://panda3.phys.unm.edu/nmcpp/gold/poets/)
+Course page [http://panda3.phys.unm.edu/nmcpp/gold/poets/](http://panda3.phys.unm.edu/nmcpp/gold/poets/)
 
 ***
 
